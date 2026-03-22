@@ -1,0 +1,17 @@
+.header{
+  background-color: seagreen;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: whitesmoke;
+  padding: 10px 20px;
+  border-radius: 5px;
+  margin: 10px;
+}
+.btn {
+  background-color: yellowgreen;
+  width: fit-content;
+  padding: 13px 20px;
+  border-radius: 10px;
+  margin: 15px;
+}
